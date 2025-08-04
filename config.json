@@ -1,0 +1,11 @@
+{
+    "invoice_number": "string",
+    "invoice_date": "string",
+    "line_items": [
+      {
+        "name": "complete item description exactly as written and item code if available",
+        "qty": "string",
+        "price": "string"
+      }
+    ]
+  }

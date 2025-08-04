@@ -1,0 +1,16 @@
+{
+  "invoice_number": "76588527",
+  "invoice_date": "11/21/2018",
+  "line_items": [
+    {
+      "name": "Nintendo 64 Console with Box, Foam and extra oem controller",
+      "qty": "1",
+      "price": "120,00"
+    },
+    {
+      "name": "Sony PlayStation 3 150GB Charcoal Black Console (Used)",
+      "qty": "4",
+      "price": "139,99"
+    }
+  ]
+}

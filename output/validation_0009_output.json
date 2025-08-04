@@ -1,0 +1,21 @@
+{
+  "invoice_number": "18001573",
+  "invoice_date": "12/30/2012",
+  "line_items": [
+    {
+      "name": "mDesign Metal Wine Rack Storage Organizer, 6 Bottles - Chrome",
+      "qty": "3",
+      "price": "22,99"
+    },
+    {
+      "name": "New Never Used CROFTON CHEFS COLLECTION WINE COOLING STICK IN PACKAGE",
+      "qty": "4",
+      "price": "3,00"
+    },
+    {
+      "name": "Refinery Wine Opener",
+      "qty": "2",
+      "price": "10,00"
+    }
+  ]
+}

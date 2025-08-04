@@ -1,0 +1,41 @@
+{
+  "invoice_number": "75367021",
+  "invoice_date": "11/12/2018",
+  "line_items": [
+    {
+      "name": "6'x3' Marble Restaurant Dining Table Top Marquetry Inlay Occasional Decor H5017B",
+      "qty": "3",
+      "price": "5 138,07"
+    },
+    {
+      "name": "Carnelian Stone Floral Pattern Dinette Table Top Marble Coffee Table 30 Inches",
+      "qty": "5",
+      "price": "993,75"
+    },
+    {
+      "name": "15\"x15\" White Marble Chess Table Carnelian Inlay Art Black Friday Gift Deco",
+      "qty": "1",
+      "price": "600,00"
+    },
+    {
+      "name": "36 Inches Marble Dinning Table Inlay Kitchen Table with Blue Elephant Design",
+      "qty": "5",
+      "price": "1 515,00"
+    },
+    {
+      "name": "25 Inches Black Marble Center Table Top with Multi Stones Coffee Table for Home",
+      "qty": "4",
+      "price": "731,25"
+    },
+    {
+      "name": "12 White Marble Center Coffee Table Top Lapis Random Inlay Cafeteria Decor W294",
+      "qty": "1",
+      "price": "248,78"
+    },
+    {
+      "name": "27\"x27\" Black Marble Top Coffee Table Floral Inlay Art Black Friday Gift Decor",
+      "qty": "1",
+      "price": "1 588,00"
+    }
+  ]
+}

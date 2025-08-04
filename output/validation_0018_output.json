@@ -1,0 +1,41 @@
+{
+  "invoice_number": "64281058",
+  "invoice_date": "11/08/2019",
+  "line_items": [
+    {
+      "name": "Gaming PC Desktop Computer HDMI RGB Intel i7 RTX 2060, HDD+SSD, Windows 10, Wifi",
+      "qty": "5",
+      "price": "999,50"
+    },
+    {
+      "name": "Ryzen Gaming Computer",
+      "qty": "4",
+      "price": "752,00"
+    },
+    {
+      "name": "Custom Built Windows 98 Retro Gaming Industrial PC Computer P2 B Montego II 5GB",
+      "qty": "1",
+      "price": "409,99"
+    },
+    {
+      "name": "Dell Optiplex Desktop Computer 790 Core i7 8GB RAM 1TB HD DVD Windows 10 PC Wifi",
+      "qty": "5",
+      "price": "159,95"
+    },
+    {
+      "name": "HP Windows 10 Pro Desktop Computer Intel QUAD CORE i5 Wifi, Keyboard & Mouse",
+      "qty": "2",
+      "price": "169,95"
+    },
+    {
+      "name": "Dell Optiplex Desktop Computer PC Quad Core i5 16GB 1TB HD Wifi Windows 10 Pro",
+      "qty": "3",
+      "price": "169,95"
+    },
+    {
+      "name": "Fast i7 RGB Gaming Desktop PC Computer VR-Ready WiFi AAA Fortnite GTAV PUBG 163",
+      "qty": "5",
+      "price": "3 950,00"
+    }
+  ]
+}

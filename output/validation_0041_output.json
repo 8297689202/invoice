@@ -1,0 +1,11 @@
+{
+  "invoice_number": "34967709",
+  "invoice_date": "01/16/2018",
+  "line_items": [
+    {
+      "name": "Nintendo 64 console complete in box with extra controller",
+      "qty": "2",
+      "price": "249,99"
+    }
+  ]
+}

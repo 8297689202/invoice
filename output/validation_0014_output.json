@@ -1,0 +1,41 @@
+{
+  "invoice_number": "76903393",
+  "invoice_date": "07/24/2012",
+  "line_items": [
+    {
+      "name": "Sony PlayStation 5 Digital Edition 825GB Video Game Console - White",
+      "qty": "1",
+      "price": "550,00"
+    },
+    {
+      "name": "Nintendo Switch Lite Yellow CONSOLE ONLY - No Accessories or Charger [B1-1]",
+      "qty": "5",
+      "price": "135,00"
+    },
+    {
+      "name": "SONY PlayStation2 Console SCPH-39000 \"Aqua Color\" / TESTED 11180",
+      "qty": "1",
+      "price": "60,00"
+    },
+    {
+      "name": "Nintendo 64 N64 Console Black Japan Tested Working NUSHA",
+      "qty": "3",
+      "price": "49,99"
+    },
+    {
+      "name": "Sony PlayStation 5 Console - White - Disc Version - CONFIRMED PRE ORDER PS5",
+      "qty": "5",
+      "price": "499,99"
+    },
+    {
+      "name": "Sega V Saturn Victor Console RG-JXI Gray Tested Working Japan",
+      "qty": "1",
+      "price": "119,99"
+    },
+    {
+      "name": "Nintendo Gameboy Original Console with Box Manual DMB-01 Japan Tested 67",
+      "qty": "5",
+      "price": "140,00"
+    }
+  ]
+}

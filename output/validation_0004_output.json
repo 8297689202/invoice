@@ -1,0 +1,21 @@
+{
+  "invoice_number": "53339803",
+  "invoice_date": "09/11/2018",
+  "line_items": [
+    {
+      "name": "Yilong 5.5'x8' Handwoven Silk Area Rugs Red Living Room Classic Carpets 1696",
+      "qty": "1",
+      "price": "3 300,00"
+    },
+    {
+      "name": "YILONG 4'x6' Golden Handmade Area Carpet Tribal Hand Knotted Silk Rugs 074B",
+      "qty": "1",
+      "price": "3 600,00"
+    },
+    {
+      "name": "Yilong 5'x7' Handknotted Silk Carpet Home Interior Classic Luxury Area Rug 1047",
+      "qty": "1",
+      "price": "8 400,00"
+    }
+  ]
+}

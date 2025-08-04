@@ -1,0 +1,26 @@
+{
+  "invoice_number": "38870308",
+  "invoice_date": "08/01/2019",
+  "line_items": [
+    {
+      "name": "Ol' Red Wine Glasses Ball Mason Jar Fancy Rednecks Set of 2 New in Box",
+      "qty": "4",
+      "price": "35,00"
+    },
+    {
+      "name": "2 Cakebread Cellars Napa Valley Wine Glasses",
+      "qty": "1",
+      "price": "29,95"
+    },
+    {
+      "name": "Vintage Wine Basket Holder - 3",
+      "qty": "1",
+      "price": "32,99"
+    },
+    {
+      "name": "Vintage Set of 3 Cobalt Blue Glass Wine Glasses / Water Goblets Barware Stemware",
+      "qty": "4",
+      "price": "24,00"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "invoice_number": "35593328",
+  "invoice_date": "06/08/2011",
+  "line_items": [
+    {
+      "name": "hp all in one desktop computer",
+      "qty": "4",
+      "price": "205,00"
+    },
+    {
+      "name": "W5 Pro Mini Pocket PC Windows 10 Computer Stick Intel Z8350 Quad Core",
+      "qty": "3",
+      "price": "119,00"
+    },
+    {
+      "name": "Gaming PC Desktop Computer HDMI RGB Intel i7 RTX 2060, HDD+SSD, Windows 10, Wifi",
+      "qty": "1",
+      "price": "999,50"
+    },
+    {
+      "name": "Lenovo C20-00...all in one desktop computer with Wireless Mouse",
+      "qty": "2",
+      "price": "277,64"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "invoice_number": "34528548",
+  "invoice_date": "11/02/2015",
+  "line_items": [
+    {
+      "name": "Dell Desktop Computers [] Core i5 16GB 2TB HD 512GB SSD [] Windows 10 PC 22\" LCD",
+      "qty": "2",
+      "price": "139,95"
+    },
+    {
+      "name": "Dell Optiplex Desktop Computer with Dual 19' LCD Monitors Windows 10 Pro",
+      "qty": "3",
+      "price": "149,95"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "invoice_number": "37999492",
+  "invoice_date": "10/22/2017",
+  "line_items": [
+    {
+      "name": "HP Computer 8300 Elite USDT PC i3-3220 3.3GHz 4GB Wins 7Home COA",
+      "qty": "4",
+      "price": "55,00"
+    },
+    {
+      "name": "Dell Optiplex Desktop Computer PC Quad Core i5 16GB 1TB HD Wifi Windows 10 Pro",
+      "qty": "3",
+      "price": "169,95"
+    },
+    {
+      "name": "HP All-in-One Computer 22\" Full-HD Display Intel 2.90GHZ 4GB 1TB HD Win10 TEAL",
+      "qty": "5",
+      "price": "449,99"
+    },
+    {
+      "name": "HP ProDesk G1 Desktop Computer Core i3 3.4GHz 8GB 500GB HD 19\" LCD Windows 10 PC",
+      "qty": "4",
+      "price": "119,95"
+    },
+    {
+      "name": "Dell Desktop Computer PC Core i5 8GB 50GB HD DVD Wifi 19\" LCD Windows 10 Pro",
+      "qty": "2",
+      "price": "144,95"
+    },
+    {
+      "name": "Dell Desktop Computer Tower Quad Intel Core i5 8GB 1TB HD DVD Wifi Windows 10 PC",
+      "qty": "5",
+      "price": "149,95"
+    }
+  ]
+}

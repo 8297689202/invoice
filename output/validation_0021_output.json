@@ -1,0 +1,41 @@
+{
+  "invoice_number": "94404257",
+  "invoice_date": "07/03/2013",
+  "line_items": [
+    {
+      "name": "BOOZ8NAO6C Shoeless Joe",
+      "qty": "5,00",
+      "price": "3,49"
+    },
+    {
+      "name": "The Fifty Greatest Conspiracies of All Time History's Biggest Myster",
+      "qty": "3,00",
+      "price": "4,49"
+    },
+    {
+      "name": "Story of a Soul: The Autobiography of St. Therese of Lisieux",
+      "qty": "5,00",
+      "price": "9,35"
+    },
+    {
+      "name": "The Complete Idiots Guide to Trouble-Free Home Re",
+      "qty": "4,00",
+      "price": "4,49"
+    },
+    {
+      "name": "Rebecca to the Rescue (American Girl (Quality))",
+      "qty": "2,00",
+      "price": "4,89"
+    },
+    {
+      "name": "Tales from the Buffalo Bills",
+      "qty": "1,00",
+      "price": "5,50"
+    },
+    {
+      "name": "Vietnam, The Decisive Battles",
+      "qty": "2,00",
+      "price": "7,68"
+    }
+  ]
+}

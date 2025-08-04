@@ -1,0 +1,36 @@
+{
+  "invoice_number": "37959814",
+  "invoice_date": "07/12/2013",
+  "line_items": [
+    {
+      "name": "10-Core Gaming Computer Desktop PC Tower HDMI 8GB DDR4 R7 Graphic CUSTOM BUILT",
+      "qty": "4",
+      "price": "348,88"
+    },
+    {
+      "name": "Dell Desktop Computer 3020 Micro Tiny PC Intel i3 4GB 120GB SSD Windows 10 WiFi",
+      "qty": "5",
+      "price": "134,95"
+    },
+    {
+      "name": "Custom Gaming Computer Ryzen 7 2700 32GB DDR4 Nvidia RTX 2060 RGB SSD 500GB HDD",
+      "qty": "2",
+      "price": "1 092,27"
+    },
+    {
+      "name": "10-Core Gaming Computer Desktop PC Tower 500 GB Quad 8GB AMD R7 GRAPHICS NEW",
+      "qty": "3",
+      "price": "501,32"
+    },
+    {
+      "name": "Dell Desktop Computer PC Optiplex 790 Quad Core i5 8GB 480GB SSD Windows 10 Wifi",
+      "qty": "5",
+      "price": "144,99"
+    },
+    {
+      "name": "Dell Desktop ComputerDIntel Core 2 Duo 8GB 1TB HD [Windows 10 PC 22\" LCD Wifi",
+      "qty": "2",
+      "price": "69,95"
+    }
+  ]
+}

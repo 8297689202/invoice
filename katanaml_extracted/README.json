@@ -1,0 +1,17 @@
+{
+  "dataset_name": "katanaml-org/invoices-donut-data-v1",
+  "total_samples": 501,
+  "splits": {
+    "train": 425,
+    "validation": 50,
+    "test": 26
+  },
+  "output_directory": "katanaml_extracted",
+  "images_directory": "katanaml_extracted/images",
+  "annotations_directory": "katanaml_extracted/annotations",
+  "file_structure": {
+    "images": "katanaml_extracted/images/[split]_[index].png",
+    "annotations": "katanaml_extracted/annotations/[split]_[index].json",
+    "complete_data": "katanaml_extracted/dataset_complete.json"
+  }
+}

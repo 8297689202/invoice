@@ -1,0 +1,31 @@
+{
+  "invoice_number": "32131502",
+  "invoice_date": "02/26/2019",
+  "line_items": [
+    {
+      "name": "FAST Dell Optiplex Windows 10 Desktop Computer Tower C2D 4GB DVD WiFi 17 LCD",
+      "qty": "1",
+      "price": "124,95"
+    },
+    {
+      "name": "Gaming PC Computer RX 580 8GB Ryzen 5 2x8GB Ram",
+      "qty": "2",
+      "price": "400,00"
+    },
+    {
+      "name": "AMD Quad Core Custom Built Gaming PC Computer Desktop 16GB 2TB Blue LED",
+      "qty": "4",
+      "price": "509,99"
+    },
+    {
+      "name": "Gaming PC Desktop Computer i5 8GB 120GB SSD+1TB Win10 WIFI +Keyboard",
+      "qty": "4",
+      "price": "168,88"
+    },
+    {
+      "name": "HP ProDesk 600 G5 Mini Desktop Computer i5-9500T 8GB 256GB SSD W10 (new)",
+      "qty": "4",
+      "price": "599,00"
+    }
+  ]
+}

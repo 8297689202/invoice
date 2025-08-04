@@ -1,0 +1,16 @@
+{
+  "invoice_number": "90446683",
+  "invoice_date": "02/11/2016",
+  "line_items": [
+    {
+      "name": "Cabi 5610 Striped White Blue Launch Maxi Dress Womens Sz M",
+      "qty": "3,00",
+      "price": "48,99"
+    },
+    {
+      "name": "Socialite White Black Striped A Line Dress With Pockets Large",
+      "qty": "5,00",
+      "price": "10,00"
+    }
+  ]
+}

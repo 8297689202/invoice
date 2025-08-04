@@ -1,0 +1,21 @@
+{
+  "invoice_number": "61874671",
+  "invoice_date": "07/26/2018",
+  "line_items": [
+    {
+      "name": "fire los angeles dress Medium",
+      "qty": "3",
+      "price": "6,50"
+    },
+    {
+      "name": "Tommy Bahama Women's V Neck Linen Floral Dress Size M Beige Short Sleeve Tan",
+      "qty": "2",
+      "price": "34,99"
+    },
+    {
+      "name": "Jams World Hawaiian [] Dress Rayon SZ.L",
+      "qty": "3",
+      "price": "65,00"
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "summary": {
+    "total_processed": 48,
+    "average_accuracy": 0.9903769841269842,
+    "accuracy_distribution": {
+      "Excellent (90-100%)": 48,
+      "Good (80-89%)": 0,
+      "Fair (70-79%)": 0,
+      "Poor (<70%)": 0
+    }
+  },
+  "detailed_results": [
+    {
+      "filename": "validation_0001",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 4,
+      "total_items": 4,
+      "average_similarity": 0.8571428571428571,
+      "total_fields": 14
+    },
+    {
+      "filename": "validation_0003",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 2,
+      "total_items": 2,
+      "average_similarity": 0.7475,
+      "total_fields": 8
+    },
+    {
+      "filename": "validation_0004",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 3,
+      "total_items": 3,
+      "average_similarity": 0.8181818181818182,
+      "total_fields": 11
+    },
+    {
+      "filename": "validation_0005",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 2,
+      "total_items": 2,
+      "average_similarity": 0.75,
+      "total_fields": 8
+    },
+    {
+      "filename": "validation_0006",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 5,
+      "total_items": 5,
+      "average_similarity": 0.8805882352941177,
+      "total_fields": 17
+    },
+    {
+      "filename": "validation_0007",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 5,
+      "total_items": 5,
+      "average_similarity": 0.8782352941176471,
+      "total_fields": 17
+    },
+    {
+      "filename": "validation_0008",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 7,
+      "total_items": 7,
+      "average_similarity": 0.9130434782608695,
+      "total_fields": 23
+    },
+    {
+      "filename": "validation_0009",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 3,
+      "total_items": 3,
+      "average_similarity": 0.8163636363636364,
+      "total_fields": 11
+    },
+    {
+      "filename": "validation_0010",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 5,
+      "total_items": 5,
+      "average_similarity": 0.8805882352941176,
+      "total_fields": 17
+    },
+    {
+      "filename": "validation_0012",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 6,
+      "total_items": 6,
+      "average_similarity": 0.8960000000000001,
+      "total_fields": 20
+    },
+    {
+      "filename": "validation_0013",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 7,
+      "total_items": 7,
+      "average_similarity": 0.9095652173913042,
+      "total_fields": 23
+    },
+    {
+      "filename": "validation_0019",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 3,
+      "total_items": 3,
+      "average_similarity": 0.8181818181818182,
+      "total_fields": 11
+    },
+    {
+      "filename": "validation_0020",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 1,
+      "total_items": 1,
+      "average_similarity": 0.6,
+      "total_fields": 5
+    },
+    {
+      "filename": "validation_0022",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 7,
+      "total_items": 7,
+      "average_similarity": 0.9130434782608695,
+      "total_fields": 23
+    },
+    {
+      "filename": "validation_0023",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 5,
+      "total_items": 5,
+      "average_similarity": 0.8811764705882353,
+      "total_fields": 17
+    },
+    {
+      "filename": "validation_0024",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 2,
+      "total_items": 2,
+      "average_similarity": 0.74375,
+      "total_fields": 8
+    },
+    {
+      "filename": "validation_0025",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 1,
+      "total_items": 1,
+      "average_similarity": 0.6,
+      "total_fields": 5
+    },
+    {
+      "filename": "validation_0027",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 5,
+      "total_items": 5,
+      "average_similarity": 0.8823529411764706,
+      "total_fields": 17
+    },
+    {
+      "filename": "validation_0029",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 7,
+      "total_items": 7,
+      "average_similarity": 0.912608695652174,
+      "total_fields": 23
+    },
+    {
+      "filename": "validation_0031",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 6,
+      "total_items": 6,
+      "average_similarity": 0.8969999999999999,
+      "total_fields": 20
+    },
+    {
+      "filename": "validation_0032",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 3,
+      "total_items": 3,
+      "average_similarity": 0.8181818181818182,
+      "total_fields": 11
+    },
+    {
+      "filename": "validation_0033",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 1,
+      "total_items": 1,
+      "average_similarity": 0.6,
+      "total_fields": 5
+    },
+    {
+      "filename": "validation_0034",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 3,
+      "total_items": 3,
+      "average_similarity": 0.8181818181818182,
+      "total_fields": 11
+    },
+    {
+      "filename": "validation_0035",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 1,
+      "total_items": 1,
+      "average_similarity": 0.6,
+      "total_fields": 5
+    },
+    {
+      "filename": "validation_0036",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 3,
+      "total_items": 3,
+      "average_similarity": 0.8163636363636364,
+      "total_fields": 11
+    },
+    {
+      "filename": "validation_0037",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 2,
+      "total_items": 2,
+      "average_similarity": 0.75,
+      "total_fields": 8
+    },
+    {
+      "filename": "validation_0038",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 5,
+      "total_items": 5,
+      "average_similarity": 0.8811764705882353,
+      "total_fields": 17
+    },
+    {
+      "filename": "validation_0039",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 2,
+      "total_items": 2,
+      "average_similarity": 0.75,
+      "total_fields": 8
+    },
+    {
+      "filename": "validation_0041",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 1,
+      "total_items": 1,
+      "average_similarity": 0.6,
+      "total_fields": 5
+    },
+    {
+      "filename": "validation_0042",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 1,
+      "total_items": 1,
+      "average_similarity": 0.6,
+      "total_fields": 5
+    },
+    {
+      "filename": "validation_0043",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 3,
+      "total_items": 3,
+      "average_similarity": 0.8145454545454546,
+      "total_fields": 11
+    },
+    {
+      "filename": "validation_0044",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 1,
+      "total_items": 1,
+      "average_similarity": 0.6,
+      "total_fields": 5
+    },
+    {
+      "filename": "validation_0045",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 2,
+      "total_items": 2,
+      "average_similarity": 0.745,
+      "total_fields": 8
+    },
+    {
+      "filename": "validation_0046",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 6,
+      "total_items": 6,
+      "average_similarity": 0.899,
+      "total_fields": 20
+    },
+    {
+      "filename": "validation_0047",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 6,
+      "total_items": 6,
+      "average_similarity": 0.899,
+      "total_fields": 20
+    },
+    {
+      "filename": "validation_0049",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 6,
+      "total_items": 6,
+      "average_similarity": 0.899,
+      "total_fields": 20
+    },
+    {
+      "filename": "validation_0050",
+      "accuracy": 1.0,
+      "header_accuracy": 1.0,
+      "item_accuracy": 1.0,
+      "perfect_items": 7,
+      "total_items": 7,
+      "average_similarity": 0.9108695652173913,
+      "total_fields": 23
+    },
+    {
+      "filename": "validation_0014",
+      "accuracy": 0.9761904761904762,
+      "header_accuracy": 1.0,
+      "item_accuracy": 0.9523809523809523,
+      "perfect_items": 6,
+      "total_items": 7,
+      "average_similarity": 0.9039130434782608,
+      "total_fields": 23
+    },
+    {
+      "filename": "validation_0018",
+      "accuracy": 0.9761904761904762,
+      "header_accuracy": 1.0,
+      "item_accuracy": 0.9523809523809523,
+      "perfect_items": 6,
+      "total_items": 7,
+      "average_similarity": 0.8682608695652173,
+      "total_fields": 23
+    },
+    {
+      "filename": "validation_0021",
+      "accuracy": 0.9761904761904762,
+      "header_accuracy": 1.0,
+      "item_accuracy": 0.9523809523809523,
+      "perfect_items": 6,
+      "total_items": 7,
+      "average_similarity": 0.9052173913043479,
+      "total_fields": 23
+    },
+    {
+      "filename": "validation_0026",
+      "accuracy": 0.9761904761904762,
+      "header_accuracy": 1.0,
+      "item_accuracy": 0.9523809523809523,
+      "perfect_items": 6,
+      "total_items": 7,
+      "average_similarity": 0.8660869565217392,
+      "total_fields": 23
+    },
+    {
+      "filename": "validation_0028",
+      "accuracy": 0.9666666666666667,
+      "header_accuracy": 1.0,
+      "item_accuracy": 0.9333333333333333,
+      "perfect_items": 4,
+      "total_items": 5,
+      "average_similarity": 0.8776470588235294,
+      "total_fields": 17
+    },
+    {
+      "filename": "validation_0011",
+      "accuracy": 0.9583333333333333,
+      "header_accuracy": 1.0,
+      "item_accuracy": 0.9166666666666666,
+      "perfect_items": 3,
+      "total_items": 4,
+      "average_similarity": 0.847857142857143,
+      "total_fields": 14
+    },
+    {
+      "filename": "validation_0015",
+      "accuracy": 0.9583333333333333,
+      "header_accuracy": 1.0,
+      "item_accuracy": 0.9166666666666666,
+      "perfect_items": 3,
+      "total_items": 4,
+      "average_similarity": 0.8528571428571429,
+      "total_fields": 14
+    },
+    {
+      "filename": "validation_0016",
+      "accuracy": 0.9583333333333333,
+      "header_accuracy": 1.0,
+      "item_accuracy": 0.9166666666666666,
+      "perfect_items": 3,
+      "total_items": 4,
+      "average_similarity": 0.785,
+      "total_fields": 14
+    },
+    {
+      "filename": "validation_0040",
+      "accuracy": 0.9583333333333333,
+      "header_accuracy": 1.0,
+      "item_accuracy": 0.9166666666666666,
+      "perfect_items": 3,
+      "total_items": 4,
+      "average_similarity": 0.8421428571428572,
+      "total_fields": 14
+    },
+    {
+      "filename": "validation_0017",
+      "accuracy": 0.9166666666666667,
+      "header_accuracy": 1.0,
+      "item_accuracy": 0.8333333333333334,
+      "perfect_items": 2,
+      "total_items": 4,
+      "average_similarity": 0.7614285714285715,
+      "total_fields": 14
+    },
+    {
+      "filename": "validation_0048",
+      "accuracy": 0.9166666666666667,
+      "header_accuracy": 1.0,
+      "item_accuracy": 0.8333333333333334,
+      "perfect_items": 2,
+      "total_items": 4,
+      "average_similarity": 0.7135714285714286,
+      "total_fields": 14
+    }
+  ]
+}
